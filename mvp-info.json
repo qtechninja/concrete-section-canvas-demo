@@ -1,0 +1,19 @@
+{
+  "name": "Concrete Section Canvas Demo",
+  "slug": "concrete-section-canvas-demo",
+  "created_at": "2026-04-28T07:19:28.444Z",
+  "stack": {
+    "frontend": "React + Vite + Tailwind CSS",
+    "backend": "Node.js + Express",
+    "database": "SQLite",
+    "testing": "Playwright",
+    "deployment": "Render"
+  },
+  "urls": {
+    "frontend_local": "http://localhost:5173",
+    "backend_local": "http://localhost:3001",
+    "frontend_prod": "https://concrete-section-canvas-demo-web.onrender.com",
+    "backend_prod": "https://concrete-section-canvas-demo-api.onrender.com"
+  },
+  "status": "scaffolded"
+}
